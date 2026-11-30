@@ -82,7 +82,7 @@ $total = 0;
             <h2>Winkelwagen</h2>
 
             <?php if (!$cart) { ?>
-                <p>Je winkelwagen is nog leeg.</p>
+                <p>Je winkelwagen is leeg.</p>
                 <a class="cart-continue" href="index.php">Bekijk onze producten</a>
             <?php } else { ?>
                 <form action="cart.php" method="post">

@@ -11,15 +11,19 @@ if(!empty($_SESSION['cart'])) {
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Re:Play Station</title>
-    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/style.css?v=<?= filemtime(__DIR__ . '/css/style.css') ?>">
 </head>
 <body>
     <div id="container">
         <?php require __DIR__ . '/includes/header.php'; ?>
-        <main>
-            <h2>Bedankt voor je bestelling, <?= $voornaam ?>!</h2>
-            <p>We hebben een bevestiging gestuurd naar <?= $email ?>.</p>
-            <p>Houd je E-mail in de gaten voor updates over je bestelling.</p>
+        <main class="checkout-confirmation">
+            <section class="confirmation-card">
+                <p class="confirmation-label">Bestelling gelukt</p>
+                <h2>Bedankt voor je bestelling, <?= $voornaam ?>!</h2>
+                <p>We hebben een bevestiging gestuurd naar <strong><?= $email ?></strong>.</p>
+                <p>Houd je e-mail in de gaten voor updates over je bestelling.</p>
+                <a class="confirmation-link" href="index.php">Verder winkelen</a>
+            </section>
         </main>
 
         <?php require __DIR__ . '/includes/footer.php'; ?>

@@ -1,5 +1,5 @@
 <header>
-    <h1>Re:Play Station</h1>
+    <img class="logo" src="images/logo.png" alt="Re:PlayStation Logo">
     <nav aria-label="Hoofdnavigatie">
         <ul>
             <li><a href="index.php">Producten</a></li>

@@ -50,6 +50,13 @@ header {
     color: #c4d7a5;
 }
 
+header .logo {
+    display: block;
+    width: min(260px, 100%);
+    height: auto;
+    margin-bottom: 16px;
+}
+
 nav ul {
     display: flex;
     flex-wrap: wrap;
@@ -511,6 +518,13 @@ button:focus-visible,
     border-top: 4px solid #345b3a;
     background-color: #c4d7a5;
     text-align: center;
+}
+
+.confirmation-logo {
+    display: block;
+    width: min(180px, 70%);
+    height: auto;
+    margin: 0 auto 20px;
 }
 
 .confirmation-label {

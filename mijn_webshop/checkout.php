@@ -18,6 +18,7 @@ if(!empty($_SESSION['cart'])) {
         <?php require __DIR__ . '/includes/header.php'; ?>
         <main class="checkout-confirmation">
             <section class="confirmation-card">
+                <img class="confirmation-logo" src="images/logo.png" alt="Re:PlayStation">
                 <p class="confirmation-label">Bestelling gelukt</p>
                 <h2>Bedankt voor je bestelling, <?= $voornaam ?>!</h2>
                 <p>We hebben een bevestiging gestuurd naar <strong><?= $email ?></strong>.</p>

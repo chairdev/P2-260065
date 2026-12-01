@@ -1,3 +1,3 @@
 <footer>
-    &copy; 2026 Re:Play Station
+    &copy; 2026 Re:PlayStation
 </footer>

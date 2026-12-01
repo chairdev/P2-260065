@@ -69,8 +69,8 @@ main {
 }
 
 .product-grid {
-    display: flex;
-    flex-wrap: wrap;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr));
     gap: 20px;
 }
 
@@ -83,6 +83,7 @@ main {
     padding: 15px;
     background-color: #c4d7a5;
     color: #1d3325;
+    text-align: center;
 }
 
 .product-card img {
@@ -243,8 +244,33 @@ footer {
 
 .product-actions {
     display: flex;
-    gap: 12px;
-    margin-top: 24px;
+    align-items: stretch;
+    gap: 10px;
+    margin-top: 16px;
+}
+
+.product-actions > a,
+.product-actions form {
+    box-sizing: border-box;
+    flex: 1 1 0;
+    min-width: 0;
+}
+
+.product-actions form {
+    display: flex;
+}
+
+.product-actions button {
+    box-sizing: border-box;
+    width: 100%;
+    padding: 12px 6px;
+    font-size: 0.85rem;
+    line-height: 1.2;
+}
+
+.product-actions > a,
+.product-actions button {
+    text-align: center;
 }
 
 .stock-status {
@@ -285,6 +311,11 @@ button {
     background-color: #1d3325;
     color: #c4d7a5;
     text-decoration: none;
+}
+
+.product-actions > a {
+    align-self: stretch;
+    padding: 12px 6px;
 }
 
 button:hover,

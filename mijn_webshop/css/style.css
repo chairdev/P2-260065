@@ -394,6 +394,46 @@ button:focus-visible,
     background-color: #5b3434;
 }
 
+.checkout-form {
+    box-sizing: border-box;
+    max-width: 900px;
+    margin: 32px auto 0;
+    padding: 28px;
+    border-top: 4px solid #345b3a;
+    background-color: #c4d7a5;
+}
+
+.checkout-fields {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+}
+
+.veld {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.veld-full {
+    grid-column: span 2;
+}
+
+.veld input,
+.veld textarea {
+    padding: 12px;
+    border: 1px solid #789461;
+    font: inherit;
+}
+
+.veld textarea {
+    min-height: 100px;
+}
+
+.checkout-submit {
+    margin-top: 16px;
+}
+
 .checkout-confirmation {
     display: grid;
     min-height: calc(100vh - 190px);
@@ -484,6 +524,18 @@ button:focus-visible,
     .cart-actions {
         align-items: flex-start;
         flex-direction: column;
+    }
+
+    .checkout-form {
+        padding: 20px;
+    }
+
+    .checkout-fields {
+        grid-template-columns: 1fr;
+    }
+
+    .veld-full {
+        grid-column: auto;
     }
 
     .confirmation-card {

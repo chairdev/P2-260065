@@ -241,6 +241,12 @@ footer {
     font-size: 0.95rem;
 }
 
+.product-actions {
+    display: flex;
+    gap: 12px;
+    margin-top: 24px;
+}
+
 .stock-status {
     margin: 0 0 14px;
     color: #345b3a;

@@ -15,7 +15,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mega Man Battle Network 6 | Re:Play Station</title>
+    <title>Re:Play Station - <?php echo $product ? htmlspecialchars($product['naam'], ENT_QUOTES, 'UTF-8') : 'Product niet gevonden'; ?></title>
+    <link rel="icon" type="image/png" href="images/favicon.png">
     <link rel="stylesheet" href="css/style.css?v=<?= filemtime(__DIR__ . '/css/style.css') ?>">
 </head>
 <body>

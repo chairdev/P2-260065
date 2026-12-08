@@ -152,10 +152,20 @@ header nav a:focus-visible {
 }
 
 footer {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
     padding: 20px;
     background-color: #345b3a;
     color: #c4d7a5;
     text-align: center;
+}
+
+.footer-favicon {
+    width: 24px;
+    height: 24px;
+    object-fit: contain;
 }
 
 .detail-page {

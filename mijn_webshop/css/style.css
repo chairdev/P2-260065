@@ -58,16 +58,12 @@ header .logo {
 }
 
 nav ul {
-    display: flex;
-    flex-wrap: wrap;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 120px), 1fr));
     gap: 20px;
     padding: 0;
     margin: 0;
     list-style: none;
-}
-
-nav li {
-    display: flex;
 }
 
 main {
@@ -84,10 +80,8 @@ main {
 .product-card {
     position: relative;
     box-sizing: border-box;
-    display: flex;
-    flex: 1 1 240px;
+    display: grid;
     min-width: 0;
-    flex-direction: column;
     gap: 10px;
     padding: 12px;
     border: 1px solid rgba(29, 51, 37, 0.12);
@@ -118,7 +112,7 @@ main {
 }
 
 .product-card a {
-    align-self: flex-start;
+    align-self: start;
 }
 
 .price {
@@ -160,7 +154,8 @@ header nav a:focus-visible {
 }
 
 footer {
-    display: flex;
+    display: grid;
+    grid-template-columns: auto auto;
     align-items: center;
     justify-content: center;
     gap: 10px;
@@ -187,8 +182,8 @@ footer {
 }
 
 .product-detail {
-    display: flex;
-    flex-wrap: wrap;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr));
     gap: 48px;
     max-width: 1050px;
     margin: 0 auto;
@@ -198,13 +193,11 @@ footer {
 }
 
 .product-image-panel {
-    flex: 0 1 calc(45% - 24px);
     min-width: 280px;
     position: relative;
 }
 
 .product-info {
-    flex: 1 1 320px;
     min-width: 0;
 }
 
@@ -258,18 +251,13 @@ footer {
 }
 
 .product-specs {
-    display: flex;
-    flex-wrap: wrap;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
     gap: 12px;
     margin: 28px 0;
     padding: 18px 0;
     border-top: 1px solid #789461;
     border-bottom: 1px solid #789461;
-}
-
-.product-specs > div {
-    flex: 1 1 0;
-    min-width: 120px;
 }
 
 .product-specs dt {
@@ -287,7 +275,8 @@ footer {
 }
 
 .product-actions {
-    display: flex;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 100px), 1fr));
     align-items: stretch;
     gap: 8px;
     margin-top: 2px;
@@ -296,12 +285,11 @@ footer {
 .product-actions > a,
 .product-actions form {
     box-sizing: border-box;
-    flex: 1 1 0;
     min-width: 0;
 }
 
 .product-actions form {
-    display: flex;
+    display: grid;
 }
 
 .product-actions button {
@@ -367,10 +355,8 @@ button {
 
 .product-actions > a {
     position: static;
-    display: flex;
-    align-self: stretch;
-    align-items: center;
-    justify-content: center;
+    display: grid;
+    place-items: center;
     padding: 12px 6px;
 }
 
@@ -450,7 +436,8 @@ button:focus-visible,
 }
 
 .cart-item {
-    display: flex;
+    display: grid;
+    grid-template-columns: 100px minmax(0, 1fr) auto auto auto;
     align-items: center;
     gap: 20px;
     padding: 16px;
@@ -465,7 +452,7 @@ button:focus-visible,
 }
 
 .cart-item-info {
-    flex: 1;
+    min-width: 0;
 }
 
 .cart-item-info h3,
@@ -491,9 +478,14 @@ button:focus-visible,
 }
 
 .cart-actions {
-    display: flex;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 180px), 1fr));
     align-items: center;
     gap: 20px;
+}
+
+.cart-actions form {
+    display: grid;
 }
 
 .cart-continue {
@@ -532,8 +524,8 @@ button:focus-visible,
 }
 
 .veld {
-    display: flex;
-    flex-direction: column;
+    display: grid;
+    grid-template-columns: 1fr;
     gap: 6px;
 }
 
@@ -614,7 +606,7 @@ button:focus-visible,
 
 @media (max-width: 700px) {
     .product-detail {
-        flex-direction: column;
+        grid-template-columns: 1fr;
         gap: 28px;
         padding: 20px;
     }
@@ -638,21 +630,21 @@ button:focus-visible,
     }
 
     .cart-item {
-        flex-wrap: wrap;
+        grid-template-columns: 100px minmax(0, 1fr);
         gap: 12px;
     }
 
     .cart-item-info {
-        min-width: calc(100% - 120px);
+        grid-column: 2;
     }
 
     .cart-line-total {
-        margin-left: auto;
+        justify-self: end;
     }
 
     .cart-actions {
-        align-items: flex-start;
-        flex-direction: column;
+        grid-template-columns: 1fr;
+        align-items: start;
     }
 
     .checkout-form {
